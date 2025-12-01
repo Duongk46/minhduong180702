@@ -10,7 +10,7 @@
 [![GitHub license](https://img.shields.io/github/license/Duongk46/tespr)](https://github.com/Duongk46/tespr)
 
 ## ✨ Highlights
-
+1
 - ✅ **CI/CD Pipeline**: Automated testing and analysis on every PR and merge
 - 🔄 **Continuous Integration**: GitHub Actions workflow for quality assurance
 - 📊 **Code Quality**: Automated linting and testing
