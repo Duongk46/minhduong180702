@@ -5,11 +5,11 @@
 
 ## 🎯 About Me
 
-- 🔭 I'm currently working on **Tespr Project**
+- 🔭 I'm currently working on **Github**
 - 🌱 I'm currently learning **new technologies**
 - 👯 I'm looking to collaborate on **open source projects**
 - 💬 Ask me about **software development**
-- 📫 How to reach me: **[your-email@example.com]**
+- 📫 How to reach me: **[minhduong18072002@gmail.com]**
 - ⚡ Fun fact: **I love coding!**
 
 ## 🏆 GitHub Achievements
